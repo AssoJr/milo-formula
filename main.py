@@ -1,0 +1,5 @@
+import os
+ENTRY = 'LOCK BLOCK verbatim in every prompt: "Milo, small round orange tabby, cream muzzle/chest/paws, 3 forehead stripes, white tip left ear only, amber eyes, teal scarf, same proportions, 3D storybook render, teal-amber palette, rain, rim light." CHARACTER: master sheet from 1 approved still (front/side/back/3-4, 4 expressions) as reference each scene; character-ref 0.8, style-ref 0.5, seed 4217, 16:9, 24fps, 5s, motion 0.4, CFG 7. WORKFLOW: approve stills, image-to-video; each clip starts on prev clip\'s last frame. CHECKLIST: ear tip left, 3 stripes, teal scarf, proportions same, else regenerate (max 3, then motion 0.3); upscale 2x, 1 LUT. SOUND: same rain loop -18dB, lantern hum 220Hz + bell, felt-piano motif per scene, no dialogue, 1 reused mew. SCENES: 1 rainy street, Milo shakes off rain, spots dim lantern; 2 follows puddle reflections, hum rises; 3 lantern flickers, Milo curls round it; 4 rain eases, lantern blooms gold, Milo sleeps in its glow. Camera at Milo eye level, slow dolly.'
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(ENTRY)
